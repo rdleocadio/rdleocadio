@@ -8,19 +8,20 @@
 - Passionate about learning, creating and solving problems  
 
 ## 💻 Tech Stack
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-2F5E8D?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)
+<div style="display: inline_block"><br>
+  <img align="center" alt="Ruby" height="40" width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Ruby.svg">
+  <img align="center" alt="Rails" height="40" width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Rails.svg">
+  <img align="center" alt="HTML" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img align="center" alt="CSS" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img align="center" alt="Js" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+  <img align="center" alt="PostgreSQL" height="40" width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg">
+  <img align="center" alt="Git" height="40" width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg">
+  <img align="center" alt="GitHub" height="40" width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg">
+</div>
 
 ### 🌐 Portfólio
 [https://rdleocadio.github.io/portfolio/](https://rdleocadio.github.io/portfolio/)
-
-## 📩 Contact me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-leoc%C3%A1dio-64475a164/)
-[![Email](https://img.shields.io/badge/-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rdleocadio.dev@gmail.com)
+&nbsp;
+## ⚙️ &nbsp;Stats
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rdleocadio&show_icons=true&locale=en&layout=compact&theme=github_dark" alt="rdleocadio" /></p>
 
