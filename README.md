@@ -21,7 +21,8 @@
 
 ### 🌐 Portfólio
 [https://rdleocadio.github.io/portfolio/](https://rdleocadio.github.io/portfolio/)
-&nbsp;
-## ⚙️ &nbsp;Stats
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rdleocadio&show_icons=true&locale=en&layout=compact&theme=github_dark" alt="rdleocadio" /></p>
 
+## ⚙️ Stats
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=rdleocadio&layout=compact&theme=github_dark" height="160"/>
+</p>
