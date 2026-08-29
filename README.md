@@ -1,8 +1,8 @@
 ## 🧑🏻‍💻 Rodrigo Leocádio
 
-- Full-stack developer  
+- Full-stack developer | Teacher at Le Wagon SP 
 - Le Wagon alumni (Batch #2166 – AI Software)
-- Studying Analysis and Systems Development
+- Analysis and Systems Development
 - MBA – Marketing, Branding & Digital
 - Business School Graduate
 - Passionate about learning, creating and solving problems  
