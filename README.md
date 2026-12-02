@@ -3,7 +3,7 @@
 - Full-stack developer | Teacher at Le Wagon SP 
 - Le Wagon alumni (Batch #2166 – AI Software)
 - Analysis and Systems Development
-- MBA – Marketing, Branding & Digital
+- MBA – Data Engineering
 - Business School Graduate
 - Passionate about learning, creating and solving problems  
 
