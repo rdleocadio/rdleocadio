@@ -1,10 +1,9 @@
 ## 🧑🏻‍💻 Rodrigo Leocádio
 
-- Full-stack developer | Teacher at Le Wagon SP 
+- Full-Stack Developer | AI Solutions Engineer | Teacher
 - Le Wagon alumni (Batch #2166 – AI Software)
 - Analysis and Systems Development
-- MBA – Data Engineering
-- Business School Graduate
+- MBA Data Engineering - FIAP
 - Passionate about learning, creating and solving problems  
 
 ## 💻 Tech Stack
@@ -18,9 +17,6 @@
   <img alt="Git" height="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg">
   <img alt="GitHub" height="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg">
 </p>
-
-### 🌐 Portfólio
-[https://rdleocadio.github.io/portfolio/](https://rdleocadio.github.io/portfolio/)
 
 ## ⚙️ Stats
 <p align="left">
